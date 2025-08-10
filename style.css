@@ -1,0 +1,159 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f5; 
+    color: #333;
+}
+
+
+header {
+    background-color: #e6e6e0; 
+    color: #222;
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+header button {
+    background-color: #d0d0c8;
+    border: none;
+    padding: 8px 12px;
+    margin-top: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+header button:hover {
+    background-color: #c0c0b8;
+}
+
+nav {
+    background-color: #dddcd5;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #cfcfc7;
+}
+
+
+main {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    padding-bottom: 70px; 
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    background-color: #f9f9f7;
+}
+
+button {
+    background-color: #b0b0a8;
+    color: #222;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #a0a098;
+}
+
+
+footer {
+    text-align: center;
+    background-color: #e6e6e0;
+    color: #222;
+    padding: 10px;
+    border-top: 2px solid #ccc;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+
+.modo-escuro {
+    background-color: #1a1a1a;
+    color: #f2f2f2;
+}
+
+.modo-escuro header {
+    background-color: #222;
+    color: #fff;
+    border-bottom: 2px solid #444;
+}
+
+.modo-escuro nav {
+    background-color: #2a2a2a;
+}
+
+.modo-escuro nav a {
+    color: #f2f2f2;
+}
+
+.modo-escuro nav a:hover {
+    background-color: #3a3a3a;
+}
+
+.modo-escuro main {
+    background-color: #2a2a2a;
+    box-shadow: none;
+}
+
+.modo-escuro footer {
+    background-color: #222;
+    color: #fff;
+    border-top: 2px solid #444;
+}
+
+.modo-escuro input,
+.modo-escuro textarea {
+    background-color: #3a3a3a;
+    color: white;
+    border: 1px solid #555;
+}
+
+.modo-escuro button {
+    background-color: #444;
+    color: white;
+}
+
+.modo-escuro button:hover {
+    background-color: #555;
+}
